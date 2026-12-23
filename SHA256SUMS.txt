@@ -1,1 +1,2 @@
 3dca71c6753623287dcf5ff5417ba766b2d110043dfb7b17b575a2ef22029472  GGUF_Subtitle_Translator_V1.0.8.zip
+f4906a088432aba7fdeb93a48f93ddc01435052296a8bba868b00f325a244bcc  Subtitle_Atelier_V1.0.9.zip
