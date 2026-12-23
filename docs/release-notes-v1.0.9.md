@@ -22,5 +22,5 @@ Release date: 2026-12-23
 
 ## SHA256
 ```text
-f4906a088432aba7fdeb93a48f93ddc01435052296a8bba868b00f325a244bcc  Subtitle_Atelier_V1.0.9.zip
+4ad389aaff43b4652ec0fc6495709218dac2e0c8894e9dcf0b3fb9a0f458f33b  Subtitle_Atelier_V1.0.9.zip
 ```
