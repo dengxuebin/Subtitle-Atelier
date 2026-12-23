@@ -30,21 +30,21 @@
 ### 翻译字幕
 
 ```cmd
-Subtitle_Atelier.bat "D:\Videos\\movie.srt" --BS science
-Subtitle_Atelier.bat "D:\Videos\\movie.ass" --BS science
+Subtitle_Atelier.bat "D:\Videos\movie.srt" --BS science
+Subtitle_Atelier.bat "D:\Videos\movie.ass" --BS science
 ```
 
 ### 仅修改样式，不翻译
 
 ```cmd
-Subtitle_Atelier.bat "D:\Videos\\movie.srt" --no-trans --BS science
-Subtitle_Atelier.bat "D:\Videos\\movie.ass" --no-trans --BS science
+Subtitle_Atelier.bat "D:\Videos\movie.srt" --no-trans --BS science
+Subtitle_Atelier.bat "D:\Videos\movie.ass" --no-trans --BS science
 ```
 
 ### 自定义中英样式
 
 ```cmd
-Subtitle_Atelier.bat "D:\Videos\\movie.srt" --BS science --zh-color "#55D7E8" --en-color "#FFFFFF" --zh-font "Microsoft YaHei" --en-font "Arial" --zh-size 46 --en-size 38
+Subtitle_Atelier.bat "D:\Videos\movie.srt" --BS science --zh-color "#55D7E8" --en-color "#FFFFFF" --zh-font "Microsoft YaHei" --en-font "Arial" --zh-size 46 --en-size 38
 ```
 
 ## 常用参数
