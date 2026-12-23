@@ -23,28 +23,28 @@
 
 ## 快速开始
 
-从 [GitHub Releases](https://github.com/dengxuebin/Subtitle-Atelier/releases) 下载完整 ZIP 并解压。编辑 `config.json` 中的 `llama_exe` 和 `model_path`，然后双击 `Subtitle_Atelier.bat)，或把 SRT / ASS 文件拖到 BAT 图标上。
+从 [GitHub Releases](https://github.com/dengxuebin/Subtitle-Atelier/releases) 下载完整 ZIP 并解压。编辑 `config.json` 中的 `llama_exe` 和 `model_path`，然后双击 `Subtitle_Atelier.bat`，或把 SRT / ASS 文件拖到 BAT 图标上。
 
 旧启动器 `GGUF_Subtitle_Translator.bat` 仍然保留，以兼容以前创建的快捷方式和脚本。
 
 ### 翻译字幕
 
 ```cmd
-Subtitle_Atelier.bat "D:\\Videos\\movie.srt" --BS science
-Subtitle_Atelier.bat "D:\\Videos\\movie.ass" --BS science
+Subtitle_Atelier.bat "D:\Videos\\movie.srt" --BS science
+Subtitle_Atelier.bat "D:\Videos\\movie.ass" --BS science
 ```
 
 ### 仅修改样式，不翻译
 
 ```cmd
-Subtitle_Atelier.bat "D:\\Videos\\movie.srt" --no-trans --BS science
-Subtitle_Atelier.bat "D:\\Videos\\movie.ass" --no-trans --BS science
+Subtitle_Atelier.bat "D:\Videos\\movie.srt" --no-trans --BS science
+Subtitle_Atelier.bat "D:\Videos\\movie.ass" --no-trans --BS science
 ```
 
 ### 自定义中英样式
 
 ```cmd
-Subtitle_Atelier.bat "D:\\Videos\\movie.srt" --BS science --zh-color "#55D7E8" --en-color "#FFFFFF" --zh-font "Microsoft YaHei" --en-font "Arial" --zh-size 46 --en-size 38
+Subtitle_Atelier.bat "D:\Videos\\movie.srt" --BS science --zh-color "#55D7E8" --en-color "#FFFFFF" --zh-font "Microsoft YaHei" --en-font "Arial" --zh-size 46 --en-size 38
 ```
 
 ## 常用参数
@@ -59,9 +59,11 @@ Subtitle_Atelier.bat "D:\\Videos\\movie.srt" --BS science --zh-color "#55D7E8" -
 
 ## 测试
 
+下载并解压完整发行 ZIP 后，在解压目录中运行：
+
 ```cmd
 py -3 translate_srt.py --self-test
-for %F in (tests\\test_*.py) do py -3 "%F"
+for %F in (tests\test_*.py) do py -3 "%F"
 ```
 
 V1.0.9 包含 10 个独立测试脚本；测试覆盖 SRT / ASS、样式处理、检查点恢复、PLaMo / Index / Generic 模拟 API，以及品牌和旧启动器兼容性。模拟 API 测试不等同于真实 GGUF 推理或 Windows / Intel Arc 实机渲染。
