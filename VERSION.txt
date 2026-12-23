@@ -1,1 +1,1 @@
-GGUF Subtitle Translator V1.0.8
+Subtitle Atelier V1.0.9
